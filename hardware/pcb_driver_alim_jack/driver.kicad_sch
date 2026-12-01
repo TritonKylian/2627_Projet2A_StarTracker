@@ -1676,7 +1676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uwt.pdf"
 			(at 111.76 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1689,6 +1689,17 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 111.76 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "UWT1E101MCL1GS"
+			(at 115.57 56.2609 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1766,7 +1777,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smbj_datasheet.pdf.pdf"
 			(at 133.35 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1779,6 +1790,17 @@
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 133.35 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMBJ15CA"
+			(at 135.89 57.1499 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1857,7 +1879,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.pololu.com/product/2980/pictures"
+		(property "Datasheet" "https://www.allegromicro.com/-/media/files/datasheets/a4988-datasheet.pdf"
 			(at 100.33 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1870,6 +1892,17 @@
 		)
 		(property "Description" "Pololu Breakout Board, Stepper Driver A4988"
 			(at 97.79 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1182"
+			(at 105.0133 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2245,7 +2278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61300411121.pdf"
 			(at 129.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2258,6 +2291,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 129.54 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300411121"
+			(at 128.905 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

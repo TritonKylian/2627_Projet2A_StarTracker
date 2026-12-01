@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "startracker")(type "KiCad")(uri "${KIPRJMOD}/startracker.kicad_sym")(options "")(descr "Symboles spécifiques au projet StarTracker"))
+)

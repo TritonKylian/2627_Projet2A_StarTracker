@@ -5,7 +5,7 @@
 	(uuid "ecde9d1e-d508-4429-baa2-a1799e5f232d")
 	(paper "A4")
 	(lib_symbols
-		(symbol "2026-11-14_15-33-26:XTPS566242DRLR"
+		(symbol "startracker:TPS566242DRLR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -24,7 +24,7 @@
 					)
 				)
 			)
-			(property "Value" "XTPS566242DRLR"
+			(property "Value" "TPS566242DRLR"
 				(at 20.32 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -46,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "XTPS566242DRLR"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps566242.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "XTPS566242DRLR"
+			(property "ki_keywords" "TPS566242DRLR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -101,7 +101,7 @@
 					)
 				)
 			)
-			(symbol "XTPS566242DRLR_0_1"
+			(symbol "TPS566242DRLR_0_1"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 -10.16)
@@ -223,7 +223,7 @@
 					)
 				)
 			)
-			(symbol "XTPS566242DRLR_1_1"
+			(symbol "TPS566242DRLR_1_1"
 				(pin power_in line
 					(at 0 -5.08 0)
 					(length 7.62)
@@ -3243,7 +3243,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:MIC5504-3.3YM5"
+		(symbol "startracker:BU33SD5WG"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3260,7 +3260,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "MIC5504-3.3YM5"
+			(property "Value" "BU33SD5WG"
 				(at -7.62 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3282,7 +3282,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X.pdf"
+			(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/buxxsd5wg-e.pdf"
 				(at -6.35 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3293,7 +3293,7 @@
 					)
 				)
 			)
-			(property "Description" "300mA Low-dropout Voltage Regulator, Vout 3.3V, Vin up to 5.5V, SOT-23"
+			(property "Description" "ROHM 500mA CMOS LDO regulator, Vout 3.3V, Vin 1.7V to 6.0V, SSOP5 (SOT-23-5)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3304,7 +3304,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Micrel LDO voltage regulator"
+			(property "ki_keywords" "ROHM LDO voltage regulator 3.3V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3326,7 +3326,7 @@
 					)
 				)
 			)
-			(symbol "MIC5504-3.3YM5_0_1"
+			(symbol "BU33SD5WG_0_1"
 				(rectangle
 					(start -7.62 -5.08)
 					(end 7.62 5.08)
@@ -3339,7 +3339,7 @@
 					)
 				)
 			)
-			(symbol "MIC5504-3.3YM5_1_1"
+			(symbol "BU33SD5WG_1_1"
 				(pin power_in line
 					(at -10.16 2.54 0)
 					(length 2.54)
@@ -3379,7 +3379,7 @@
 				(pin input line
 					(at -10.16 -2.54 0)
 					(length 2.54)
-					(name "EN"
+					(name "STBY"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4621,7 +4621,7 @@
 		(uuid "57048723-ef2f-4fb7-aa27-1b57540a6870")
 	)
 	(junction
-		(at 69.85 48.26)
+		(at 68.58 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5750344d-2dd6-40df-acf2-4b4be7f80ae3")
@@ -4687,12 +4687,6 @@
 		(uuid "cd3a0fd2-5f13-4c90-9ae7-09bed17956dc")
 	)
 	(junction
-		(at 60.96 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0d81b79-768c-4788-92cd-7069c7403083")
-	)
-	(junction
 		(at 93.98 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4709,6 +4703,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed84bc21-0f90-4552-83dd-29f7b4ec6360")
+	)
+	(junction
+		(at 78.74 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f73d4b12-a572-4e9c-a6cb-e7aa7ad2e4e8")
 	)
 	(no_connect
 		(at 226.06 134.62)
@@ -4828,7 +4828,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 38.1) (xy 60.96 38.1)
+			(xy 54.61 38.1) (xy 63.5 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4838,7 +4838,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 48.26) (xy 69.85 50.8)
+			(xy 68.58 48.26) (xy 68.58 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4918,16 +4918,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 38.1) (xy 64.77 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ae5afe3-9705-47ef-ac54-242807fe55e2")
-	)
-	(wire
-		(pts
 			(xy 105.41 165.1) (xy 105.41 166.37)
 		)
 		(stroke
@@ -4998,6 +4988,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 48.26) (xy 78.74 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62f7ec99-b645-4cf2-b134-dc1e3e8687b0")
+	)
+	(wire
+		(pts
 			(xy 20.32 172.72) (xy 22.86 172.72)
 		)
 		(stroke
@@ -5028,16 +5028,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 45.72) (xy 60.96 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73f9caea-b8b1-4f4f-aa19-4cdb35cb1217")
-	)
-	(wire
-		(pts
 			(xy 151.13 97.79) (xy 151.13 100.33)
 		)
 		(stroke
@@ -5045,16 +5035,6 @@
 			(type default)
 		)
 		(uuid "74089572-b15b-4a16-80c7-a4e65c0cc7ef")
-	)
-	(wire
-		(pts
-			(xy 60.96 48.26) (xy 69.85 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74882b8b-64a3-4a4a-98ff-2e903bb052ce")
 	)
 	(wire
 		(pts
@@ -5198,7 +5178,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 38.1) (xy 92.71 38.1)
+			(xy 73.66 38.1) (xy 92.71 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5208,7 +5188,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 45.72) (xy 69.85 48.26)
+			(xy 68.58 45.72) (xy 68.58 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5248,7 +5228,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 58.42) (xy 69.85 62.23)
+			(xy 68.58 58.42) (xy 68.58 62.23)
 		)
 		(stroke
 			(width 0)
@@ -5328,6 +5308,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 55.88) (xy 54.61 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d52b01c0-3d9b-43bc-95ac-2c2abaa7cea1")
+	)
+	(wire
+		(pts
 			(xy 20.32 182.88) (xy 20.32 179.07)
 		)
 		(stroke
@@ -5368,13 +5358,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 38.1) (xy 54.61 52.07)
+			(xy 54.61 38.1) (xy 54.61 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ecf339f8-5307-49c2-b39a-95780a490b48")
+	)
+	(wire
+		(pts
+			(xy 78.74 45.72) (xy 78.74 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed3f64f9-851b-4ef8-8714-41a4fe16b7f6")
 	)
 	(wire
 		(pts
@@ -6338,7 +6338,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61300411121.pdf"
 			(at 248.92 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6351,6 +6351,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
 			(at 248.92 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61300411121"
+			(at 249.555 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6376,85 +6387,6 @@
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
 					(reference "JPCB1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 60.96 41.91 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "060def1a-f645-4f33-ac02-ec1fdf09542c")
-		(property "Reference" "D2"
-			(at 54.61 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D_Zener"
-			(at 57.15 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 60.96 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode"
-			(at 60.96 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0c35d0f4-10cd-4a45-aab4-a93a72f28452")
-		)
-		(pin "2"
-			(uuid "30649684-0376-479d-8010-04d21a81f6c0")
-		)
-		(instances
-			(project "pcb_driver_alim_jack"
-				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -6541,7 +6473,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 54.61 55.88 90)
+		(at 54.61 52.07 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6552,7 +6484,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c46d90f-308d-4342-89c5-fd9466a6b395")
 		(property "Reference" "D1"
-			(at 57.15 54.6099 90)
+			(at 57.15 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6563,7 +6495,7 @@
 			)
 		)
 		(property "Value" "D_TVS"
-			(at 57.15 57.1499 90)
+			(at 57.15 53.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6574,7 +6506,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 54.61 55.88 0)
+			(at 54.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6584,8 +6516,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 54.61 55.88 0)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smbj_datasheet.pdf.pdf"
+			(at 54.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6596,7 +6528,18 @@
 			)
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 54.61 55.88 0)
+			(at 54.61 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMBJ15CA"
+			(at 57.15 50.7999 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6666,7 +6609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
 			(at 151.13 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6679,6 +6622,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 151.13 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0718KL"
+			(at 153.67 102.8699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6826,7 +6780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
 			(at 93.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6839,6 +6793,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07220KL"
+			(at 96.52 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7077,6 +7042,17 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 25.4 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 29.21 177.7999 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7477,6 +7453,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 29.21 165.0999 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7ef67a03-54a2-48c0-b9df-39db44ac64f5")
 		)
@@ -7612,7 +7599,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR71H105KA12%23"
 			(at 105.41 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -7625,6 +7612,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 105.41 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 107.95 167.6462 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7773,7 +7771,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
 			(at 151.13 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7786,6 +7784,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 151.13 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 153.67 91.4399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,6 +7886,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 29.21 171.4499 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d10265f0-acab-4839-a593-4c7b1fb8cfbf")
 		)
@@ -7934,7 +7954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM188R71H104KA93%23"
 			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7947,6 +7967,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 66.04 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 62.23 100.3301 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,7 +8047,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61A226ME51%23"
 			(at 104.14 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8029,6 +8060,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 104.14 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A226ME51L"
+			(at 107.95 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8176,7 +8218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM1885C1H330JA01%23"
 			(at 82.55 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8189,6 +8231,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 82.55 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H330JA01D"
+			(at 86.36 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8436,6 +8489,17 @@
 				)
 			)
 		)
+		(property "MPN" ""
+			(at 29.21 158.7499 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b289dadf-dd23-4289-9abc-431a4e20c707")
 		)
@@ -8443,6 +8507,99 @@
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
+		(at 68.58 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a8abdab-826f-4cc6-beb2-7cedc049a47b")
+		(property "Reference" "Q1"
+			(at 68.58 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Q_PMOS_GSD"
+			(at 68.58 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
+			(at 66.04 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/irf4905spbf.pdf"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IRF4905STRLPBF"
+			(at 68.58 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a1d59f93-ea8e-437f-b637-22fd658a434c")
+		)
+		(pin "1"
+			(uuid "d7c2eb87-e2a6-427e-af60-066861044dc8")
+		)
+		(pin "2"
+			(uuid "5204a208-dbef-4169-8f24-18258b4174cb")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -8571,7 +8728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM188R71H104KA93%23"
 			(at 114.3 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8584,6 +8741,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 118.11 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +8819,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61304021821.pdf"
 			(at 218.44 127 0)
 			(hide yes)
 			(show_name no)
@@ -8664,6 +8832,17 @@
 		)
 		(property "Description" "Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 218.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "61304021821"
+			(at 219.71 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +9060,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:MIC5504-3.3YM5")
+		(lib_id "startracker:BU33SD5WG")
 		(at 87.63 167.64 0)
 		(unit 1)
 		(body_style 1)
@@ -8923,7 +9102,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC550X.pdf"
+		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/buxxsd5wg-e.pdf"
 			(at 81.28 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8934,8 +9113,19 @@
 				)
 			)
 		)
-		(property "Description" "300mA Low-dropout Voltage Regulator, Vout 3.3V, Vin up to 5.5V, SOT-23"
+		(property "Description" "ROHM 500mA CMOS LDO regulator, Vout 3.3V, Vin 1.7V to 6.0V, SSOP5 (SOT-23-5)"
 			(at 87.63 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BU33SD5WG-TR"
+			(at 87.63 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8964,89 +9154,6 @@
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
 					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_PMOS_GSD")
-		(at 69.85 40.64 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a9e86f9-33a2-4a64-9ff6-90772045fa49")
-		(property "Reference" "Q1"
-			(at 69.85 31.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Q_PMOS_GSD"
-			(at 69.85 34.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
-			(at 72.39 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "P-MOSFET transistor, gate/source/drain"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "60176d9a-aa55-4a7e-8d4e-3e341fb08321")
-		)
-		(pin "1"
-			(uuid "2dac061f-eadf-4e44-9a13-4201ed030dfb")
-		)
-		(pin "2"
-			(uuid "396d73e8-1eaa-4e36-a9f4-9b71722cd5d7")
-		)
-		(instances
-			(project "pcb_driver_alim_jack"
-				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -9300,7 +9407,7 @@
 		(dnp no)
 		(uuid "a6174926-dfe1-44fd-b88e-5ac151ae53e0")
 		(property "Reference" "C2"
-			(at 78.74 44.45 0)
+			(at 96.52 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9311,7 +9418,7 @@
 			)
 		)
 		(property "Value" "100u"
-			(at 78.74 46.99 0)
+			(at 96.52 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9332,7 +9439,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uwt.pdf"
 			(at 92.71 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9345,6 +9452,17 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 92.71 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "UWT1E101MCL1GS"
+			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9492,7 +9610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
 			(at 93.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -9505,6 +9623,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 93.98 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0730KL"
+			(at 96.52 125.7299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9766,7 +9895,7 @@
 		)
 	)
 	(symbol
-		(lib_id "2026-11-14_15-33-26:XTPS566242DRLR")
+		(lib_id "startracker:TPS566242DRLR")
 		(at 96.52 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -9787,7 +9916,7 @@
 				)
 			)
 		)
-		(property "Value" "XTPS566242DRLR"
+		(property "Value" "TPS566242DRLR"
 			(at 116.84 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9809,7 +9938,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "XTPS566242DRLR"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps566242.pdf"
 			(at 96.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9822,6 +9951,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS566242DRLR"
 			(at 96.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9902,7 +10042,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744777002.pdf"
 			(at 76.2 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -9995,7 +10135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61E106KA73%23"
 			(at 48.26 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10008,6 +10148,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 48.26 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61E106KA73L"
+			(at 52.07 97.7899 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10034,7 +10185,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 69.85 54.61 0)
+		(at 68.58 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10045,7 +10196,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf5c3f55-cb9a-4e8b-9f6c-b394bbf768cd")
 		(property "Reference" "R1"
-			(at 72.39 53.3399 0)
+			(at 71.12 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10056,7 +10207,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 72.39 55.8799 0)
+			(at 71.12 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10067,7 +10218,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 68.072 54.61 90)
+			(at 66.802 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10077,8 +10228,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 69.85 54.61 0)
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+			(at 68.58 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10089,7 +10240,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 69.85 54.61 0)
+			(at 68.58 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC1206FR-0710KL"
+			(at 71.12 53.3399 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10315,7 +10477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR71H105KA12%23"
 			(at 67.31 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -10328,6 +10490,17 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 67.31 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 69.85 170.1862 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10432,7 +10605,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 62.23 0)
+		(at 68.58 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10443,7 +10616,7 @@
 		(fields_autoplaced yes)
 		(uuid "da42e997-4eec-4c10-910b-4641cc3de751")
 		(property "Reference" "#PWR06"
-			(at 69.85 68.58 0)
+			(at 68.58 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10454,7 +10627,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 67.31 0)
+			(at 68.58 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10464,7 +10637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 62.23 0)
+			(at 68.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10475,7 +10648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 62.23 0)
+			(at 68.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10486,7 +10659,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 62.23 0)
+			(at 68.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10864,7 +11037,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/pj-102ah.pdf"
 			(at 44.45 41.656 0)
 			(hide yes)
 			(show_name no)
@@ -10877,6 +11050,17 @@
 		)
 		(property "Description" "DC Barrel Jack"
 			(at 43.18 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PJ-102AH"
+			(at 43.18 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11053,6 +11237,96 @@
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 78.74 41.91 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8a10144-ff9c-437c-ad7b-69bdde34ed41")
+		(property "Reference" "D2"
+			(at 72.39 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 74.93 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 78.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZX79_SER.pdf"
+			(at 78.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 78.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BZX79-C10,113"
+			(at 72.39 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "568dbbd8-a5ec-4126-8ed5-53868eb60168")
+		)
+		(pin "2"
+			(uuid "d0b8ef4b-a127-478f-a88d-5ab3a11885ad")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "D2")
 					(unit 1)
 				)
 			)

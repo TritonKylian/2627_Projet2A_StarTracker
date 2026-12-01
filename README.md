@@ -42,7 +42,7 @@ flowchart LR
     subgraph PCB1["PCB Driver + Alimentation"]
         PROT["Protection entrée<br/>PMOS anti-inversion + TVS"]
         BUCK["Buck TPS566242<br/>12 V → 5 V"]
-        LDO["LDO MIC5504<br/>5 V → 3,3 V"]
+        LDO["LDO BU33SD5WG<br/>5 V → 3,3 V"]
         DRA["Driver TMC2209<br/>axe RA"]
         DDEC["Driver TMC2209<br/>axe DEC"]
     end
@@ -101,7 +101,7 @@ flowchart LR
 | Moteurs | 2× NEMA17 [17HM15‑0904S](docs/datasheets/17HM15-0904S_datasheet.pdf) (0,9°/pas) | Axes RA et DEC |
 | Drivers | 2× BigTreeTech [TMC2209](docs/datasheets/TMC2209_datasheet.pdf) v1.2 | Commande silencieuse en micro‑pas |
 | Capteur | ASM330LHH (IMU, I²C) | Mesure de l'orientation |
-| Alimentation | Jack 12 V, buck TPS566242 (5 V), LDO MIC5504 (3,3 V) | Alimentation des moteurs, de la Pi et de la logique |
+| Alimentation | Jack 12 V, buck TPS566242 (5 V), LDO BU33SD5WG (3,3 V) | Alimentation des moteurs, de la Pi et de la logique |
 | Transmission | Poulies GT2 16T + courroies GT2, couronne 400 dents | Réduction 25:1 |
 | Structure | Profilés 2020, roulements 6001 / 6801, pièces imprimées en 3D | Monture |
 
