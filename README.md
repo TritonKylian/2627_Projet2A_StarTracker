@@ -36,7 +36,7 @@ Projet de 2ème année sur un suiveur d'étoile pour faire de l'astrophotographi
 [Matériel utilisé]()
 
 ## Journal de Bord du projet 
-[Journal de Bord]()
+[Journal de Bord](docs/management/Journal_de_bord.md)
 
 ## Répartition des Tâches
 | **Nom Prénom** | **Tâche(s)** |

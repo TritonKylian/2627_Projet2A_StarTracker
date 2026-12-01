@@ -61,7 +61,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "pcb alim JACK.kicad_prl",
+    "filename": "pcb_driver_alim_jack.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

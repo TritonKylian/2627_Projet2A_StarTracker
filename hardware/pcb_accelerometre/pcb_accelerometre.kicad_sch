@@ -2405,7 +2405,7 @@
 			(uuid "e888d8ad-1890-4161-a8c0-9d9025624e21")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "R4")
 					(unit 1)
@@ -2475,7 +2475,7 @@
 			(uuid "eb40b491-2e4b-45af-8864-52c835b526f8")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "R2")
 					(unit 1)
@@ -2542,7 +2542,7 @@
 			(uuid "0183fe86-a5a2-4ce6-aa9c-1af3b8fb5dcf")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR04")
 					(unit 1)
@@ -2609,7 +2609,7 @@
 			(uuid "0acaa10e-0691-4462-8f38-1f09a4b48bed")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR016")
 					(unit 1)
@@ -2678,7 +2678,7 @@
 			(uuid "5eb3188f-4e0e-43cd-9157-f6a524153c26")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "C3")
 					(unit 1)
@@ -2745,7 +2745,7 @@
 			(uuid "6a978aa1-17bf-41c1-b983-2e03df3245ff")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR015")
 					(unit 1)
@@ -2812,7 +2812,7 @@
 			(uuid "a5a22649-384c-4abb-a7c9-f93138d6940f")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "H2")
 					(unit 1)
@@ -2878,7 +2878,7 @@
 			(uuid "9c318cdf-7d9d-4cd6-97fb-f993ec5d0216")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR08")
 					(unit 1)
@@ -3020,7 +3020,7 @@
 			(uuid "33e4e512-590c-4e48-8740-bd4d826eae36")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR012")
 					(unit 1)
@@ -3087,7 +3087,7 @@
 			(uuid "ccef4e24-ed77-4f9c-88ea-3a06545a8616")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR011")
 					(unit 1)
@@ -3154,7 +3154,7 @@
 			(uuid "88485844-cdbb-4244-a37e-83eaf5b6439a")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR017")
 					(unit 1)
@@ -3220,7 +3220,7 @@
 			(uuid "6909538d-1a6c-4da4-8b78-2da4a3cd8153")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR03")
 					(unit 1)
@@ -3297,7 +3297,7 @@
 			(uuid "5b7dfdd9-8b12-4ef4-9e8c-287821a11d69")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "D1")
 					(unit 1)
@@ -3433,7 +3433,7 @@
 			(uuid "e6499a8b-25d0-4c75-86ff-b16e0c7a66c9")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR02")
 					(unit 1)
@@ -3606,7 +3606,7 @@
 			(uuid "9806f2b0-d046-44be-b1f0-5855b14b6c28")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "H3")
 					(unit 1)
@@ -3673,7 +3673,7 @@
 			(uuid "0cba396b-ce98-4a3b-8dbb-173d9e1ee905")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR013")
 					(unit 1)
@@ -3743,7 +3743,7 @@
 			(uuid "59c6e981-3ee9-4d3c-82de-72a6ebe11d67")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "C2")
 					(unit 1)
@@ -3808,7 +3808,7 @@
 			(uuid "1a5c9eba-74c5-417e-af90-0d379efe95bf")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR09")
 					(unit 1)
@@ -3875,7 +3875,7 @@
 			(uuid "e3cae6d8-799c-4eb4-bf6f-15d81aad745c")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "H1")
 					(unit 1)
@@ -3941,7 +3941,7 @@
 			(uuid "4c034e7f-435f-4d35-ae45-37b5ef41b30d")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#FLG02")
 					(unit 1)
@@ -4076,7 +4076,7 @@
 			(uuid "d4bc4410-c31d-4a34-aaa3-e887b50a6592")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR010")
 					(unit 1)
@@ -4143,7 +4143,7 @@
 			(uuid "1ac510a0-d510-43ba-8d92-24fd3daa9cd5")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR036")
 					(unit 1)
@@ -4210,7 +4210,7 @@
 			(uuid "e753cfd3-623d-40a3-88a2-aff86c9c6c4f")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR07")
 					(unit 1)
@@ -4277,7 +4277,7 @@
 			(uuid "ba274dd9-46f0-4185-b98f-037a914b5b52")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "H4")
 					(unit 1)
@@ -4343,7 +4343,7 @@
 			(uuid "fa145d5c-4dd9-4198-96f6-3559f200c8a4")
 		)
 		(instances
-			(project "PCB startracker accéléromètre"
+			(project "pcb_accelerometre"
 				(path "/21363252-fbf5-417d-884c-973e33c48f93"
 					(reference "#PWR01")
 					(unit 1)

@@ -216,7 +216,7 @@
 		(property ki_fp_filters "SOT?23?5*")
 		(path "/9992a4e7-d92e-4c3c-a48a-f91b2fe6030f")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -619,7 +619,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/7a1f9b61-373c-4654-8271-3bf1e08ac083")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -740,7 +740,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/04ca5bbf-253f-4bd9-8237-00a0efafdb72")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1004,7 +1004,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/418b83b0-2a8a-4fd6-b641-3d74c7c3ae4a")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1835,7 +1835,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/401bf5a0-249d-4af6-ab12-1409c6af42c5")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1993,7 +1993,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0e36214e-3d25-44bc-8475-ec915a9b955b")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2419,7 +2419,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/b9be23c0-1c9c-49e4-8c9b-2372127e4dbe")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3487,7 +3487,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4a6ed629-d3e9-4bdc-8b68-c4c14ab280e2")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4093,7 +4093,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/2b91885d-0fb4-4b7e-adf5-c4ce1595ae6f")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4214,7 +4214,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/17c30257-b07d-4ae5-841f-184d05b21533")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4364,7 +4364,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/0c46d90f-308d-4342-89c5-fd9466a6b395")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4652,7 +4652,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/535d44d5-5e4d-4168-b18e-ef13ea6f7329")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5537,7 +5537,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7c7a171c-0908-4644-8bee-b4e1aafa05fa")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5976,7 +5976,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/3d9cbf98-f0c0-4dd1-8be2-e778ff001ff4")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6097,7 +6097,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/bd0daa12-3c51-4d9e-a5b7-3a4872039e60")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6255,7 +6255,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/a6174926-dfe1-44fd-b88e-5ac151ae53e0")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6702,7 +6702,7 @@
 		(property ki_fp_filters "SOT6_DRL_TEX SOT6_DRL_TEX-M SOT6_DRL_TEX-L")
 		(path "/b9a228f7-b13b-49f8-9502-45fa6c3b1f34")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7024,7 +7024,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cf5c3f55-cb9a-4e8b-9f6c-b394bbf768cd")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7462,7 +7462,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/40d3cd16-6e33-4f0f-8b55-fbd444e4e055")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7612,7 +7612,7 @@
 		(property ki_fp_filters "BarrelJack*")
 		(path "/eecb077e-5cc4-4833-bce0-bfdd90a16fe2")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7998,7 +7998,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d9ee0774-04f3-4077-8da9-2e65c1e54e43")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8156,7 +8156,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a72b7c81-87c4-49ba-80a1-134c8be02015")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8314,7 +8314,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/060def1a-f645-4f33-ac02-ec1fdf09542c")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8589,7 +8589,7 @@
 		)
 		(path "/9a9e86f9-33a2-4a64-9ff6-90772045fa49")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9826,7 +9826,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4d1ce8fd-a768-4a72-9647-3d892c8bb2af")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9989,7 +9989,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/87c0b5a3-0bb0-4570-aa44-f95f01e2d4d8")
 		(sheetname "/")
-		(sheetfile "pcb alim JACK.kicad_sch")
+		(sheetfile "pcb_driver_alim_jack.kicad_sch")
 		(units
 			(unit
 				(name "A")

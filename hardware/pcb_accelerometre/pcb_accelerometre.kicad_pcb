@@ -142,7 +142,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/f2aebf3b-cae4-451b-abf4-f943704c74fc")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -246,7 +246,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/bd18623b-a4dd-4185-a010-1f5b0cb3ec02")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -363,7 +363,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/909f2886-e6f8-4488-bca6-c14b1368050a")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 0.735)
@@ -555,7 +555,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/93e2a954-f08a-4aa4-abbd-cb9529afd43f")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -696,7 +696,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d381eeef-0134-4c87-8ae7-88e0e32ee094")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -838,7 +838,7 @@
 		(property ki_fp_filters "LGA-14L_2P5X3X0P83_STM LGA-14L_2P5X3X0P83_STM-M LGA-14L_2P5X3X0P83_STM-L")
 		(path "/aee6f737-8e73-45d1-8272-650dd66dca45")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.6764 -1.4224)
@@ -2023,7 +2023,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/379b9b0b-e510-4e9a-b59f-83205bf91d5a")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -2164,7 +2164,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/52384fd4-205b-40e1-9cf2-d464cd1e85b5")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 10.06 0.8)
@@ -2684,7 +2684,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/420ddcaa-988d-44a9-a3b0-cc5500210517")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -2788,7 +2788,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0414f47f-25a3-4252-ae39-f889122499b4")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -2929,7 +2929,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b59c7008-c67a-476c-ba0a-12b212287bd6")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -3070,7 +3070,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/b0c58404-26cf-43bf-8c37-704d396f94bb")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -3174,7 +3174,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/07827a3d-5a93-460d-a834-b334daec9805")
 		(sheetname "/")
-		(sheetfile "PCB startracker accéléromètre.kicad_sch")
+		(sheetfile "pcb_accelerometre.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)

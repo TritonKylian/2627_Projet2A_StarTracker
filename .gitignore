@@ -1,1 +1,4 @@
-# gitignore pour tous les fichiers
+# Fichiers système
+.DS_Store
+Thumbs.db
+*~
