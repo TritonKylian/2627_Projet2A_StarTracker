@@ -5,264 +5,6 @@
 	(uuid "ecde9d1e-d508-4429-baa2-a1799e5f232d")
 	(paper "A4")
 	(lib_symbols
-		(symbol "startracker:TPS566242DRLR"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U2"
-				(at 20.32 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "TPS566242DRLR"
-				(at 20.32 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "SOT6_DRL_TEX"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps566242.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TPS566242DRLR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT6_DRL_TEX SOT6_DRL_TEX-M SOT6_DRL_TEX-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS566242DRLR_0_1"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -10.16) (xy 33.02 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 33.02 -10.16) (xy 33.02 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 7.62)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 40.64 -2.54 180)
-					(length 7.62)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 40.64 0 180)
-					(length 7.62)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TPS566242DRLR_1_1"
-				(pin power_in line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 40.64 -5.08 180)
-					(length 7.62)
-					(name "AGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Barrel_Jack"
 			(pin_names
 				(offset 1.016)
@@ -3243,197 +2985,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "startracker:BU33SD5WG"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -7.62 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BU33SD5WG"
-				(at -7.62 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/buxxsd5wg-e.pdf"
-				(at -6.35 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "ROHM 500mA CMOS LDO regulator, Vout 3.3V, Vin 1.7V to 6.0V, SSOP5 (SOT-23-5)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "ROHM LDO voltage regulator 3.3V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23?5*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BU33SD5WG_0_1"
-				(rectangle
-					(start -7.62 -5.08)
-					(end 7.62 5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "BU33SD5WG_1_1"
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "STBY"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:Q_PMOS_GSD"
 			(pin_names
 				(offset 0)
@@ -4377,6 +3928,455 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "startracker:BU33SD5WG"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BU33SD5WG"
+				(at -7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/buxxsd5wg-e.pdf"
+				(at -6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "ROHM 500mA CMOS LDO regulator, Vout 3.3V, Vin 1.7V to 6.0V, SSOP5 (SOT-23-5)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ROHM LDO voltage regulator 3.3V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BU33SD5WG_0_1"
+				(rectangle
+					(start -7.62 -5.08)
+					(end 7.62 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "BU33SD5WG_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "STBY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "startracker:TPS566242DRLR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U2"
+				(at 20.32 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "TPS566242DRLR"
+				(at 20.32 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "SOT6_DRL_TEX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps566242.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TPS566242DRLR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT6_DRL_TEX SOT6_DRL_TEX-M SOT6_DRL_TEX-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS566242DRLR_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 33.02 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -10.16) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 7.62)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TPS566242DRLR_1_1"
+				(pin power_in line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 -5.08 180)
+					(length 7.62)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -6150,7 +6150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0179cbd1-1f91-4de2-a532-5200e699ad86")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR07"
 			(at 67.31 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6210,7 +6210,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR03")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -6228,7 +6228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02e29926-0b0e-46c7-af5b-e0b4da152e90")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR026"
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6289,7 +6289,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR012")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6404,7 +6404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bb6f8a3-53be-4c02-9199-a88db41c0bbb")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 22.225 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -6465,7 +6465,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -6576,7 +6576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e36214e-3d25-44bc-8475-ec915a9b955b")
-		(property "Reference" "R3"
+		(property "Reference" "R5"
 			(at 153.67 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6651,7 +6651,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "R3")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -6669,7 +6669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "105a85da-3658-45ba-8763-04f1c8a2f882")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR015"
 			(at 105.41 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6729,7 +6729,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR022")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6747,7 +6747,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17c30257-b07d-4ae5-841f-184d05b21533")
-		(property "Reference" "R4"
+		(property "Reference" "R2"
 			(at 96.52 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6822,7 +6822,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "R4")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -6840,7 +6840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "240098b0-b7b0-437e-afac-e8267806afbf")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR013"
 			(at 96.52 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6900,7 +6900,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR040")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6918,7 +6918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24415dc6-c8ff-410a-b4b5-3b53ec326e71")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR06"
 			(at 66.04 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6978,7 +6978,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR020")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7086,7 +7086,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30318412-934e-4697-a24b-3b83321e54f4")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR010"
 			(at 87.63 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -7146,7 +7146,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR021")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7164,7 +7164,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "312de911-81b0-40dd-af57-dda87fbc6047")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR014"
 			(at 104.14 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7224,7 +7224,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR042")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7242,7 +7242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3292f76a-cbac-471b-8719-94d160de8e94")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR030"
 			(at 234.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7302,7 +7302,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR05")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7320,7 +7320,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a427f93-ea50-4215-bcd5-e18f63889922")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR019"
 			(at 124.46 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7380,7 +7380,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR045")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -7488,7 +7488,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ee46b84-f4c6-41f9-9b75-b8eab80e5439")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 74.93 165.735 0)
 			(hide yes)
 			(show_name no)
@@ -7548,7 +7548,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -7566,7 +7566,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "401bf5a0-249d-4af6-ab12-1409c6af42c5")
-		(property "Reference" "C4"
+		(property "Reference" "C7"
 			(at 107.95 167.6462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7641,7 +7641,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C4")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -7659,7 +7659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40594eab-de67-476c-ad31-027da7c4c695")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR028"
 			(at 232.41 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7720,7 +7720,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR014")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -7738,7 +7738,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40d3cd16-6e33-4f0f-8b55-fbd444e4e055")
-		(property "Reference" "R2"
+		(property "Reference" "R4"
 			(at 153.67 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7813,7 +7813,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "R2")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7921,7 +7921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a6ed629-d3e9-4bdc-8b68-c4c14ab280e2")
-		(property "Reference" "C8"
+		(property "Reference" "C2"
 			(at 62.23 100.3301 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7996,7 +7996,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C8")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -8014,7 +8014,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d1ce8fd-a768-4a72-9647-3d892c8bb2af")
-		(property "Reference" "C9"
+		(property "Reference" "C6"
 			(at 107.95 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8089,7 +8089,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C9")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -8107,7 +8107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51871448-9663-40f8-a82d-b4d1bf7675a0")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR017"
 			(at 107.95 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8167,7 +8167,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR046")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8185,7 +8185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "535d44d5-5e4d-4168-b18e-ef13ea6f7329")
-		(property "Reference" "C11"
+		(property "Reference" "C4"
 			(at 86.36 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8260,7 +8260,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C11")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8278,7 +8278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cd027ce-3c0c-4fd9-93a8-4e33ce852e6e")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR02"
 			(at 44.45 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8338,7 +8338,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR047")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -8356,7 +8356,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c7dc46d-e6bd-4d36-8362-455a496bd3d3")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR020"
 			(at 137.16 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -8416,7 +8416,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR041")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -8695,7 +8695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c7a171c-0908-4644-8bee-b4e1aafa05fa")
-		(property "Reference" "C10"
+		(property "Reference" "C8"
 			(at 118.11 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8770,7 +8770,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C10")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -8788,7 +8788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "87c0b5a3-0bb0-4570-aa44-f95f01e2d4d8")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 219.71 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8975,7 +8975,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8993,7 +8993,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92527e04-2958-4880-b456-d536d3bbdd35")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR032"
 			(at 261.62 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9053,7 +9053,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR017")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -9071,7 +9071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9992a4e7-d92e-4c3c-a48a-f91b2fe6030f")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 87.63 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9153,7 +9153,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -9171,7 +9171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c1b5165-be93-4cdf-a15e-85cf2460395e")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR023"
 			(at 207.01 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9232,7 +9232,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR09")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -9250,7 +9250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ffba89e-f2a7-41a6-ae56-e87e3c15d8e6")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR012"
 			(at 93.98 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9310,7 +9310,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR044")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9328,7 +9328,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a227bbf5-c4ed-4b73-9fab-96ca5cec2d08")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR024"
 			(at 207.01 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9389,7 +9389,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR010")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -9406,7 +9406,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6174926-dfe1-44fd-b88e-5ac151ae53e0")
-		(property "Reference" "C2"
+		(property "Reference" "C5"
 			(at 96.52 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9481,7 +9481,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C2")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9499,7 +9499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6ffb6a0-2bf3-483a-bf0b-9f5bea7b4f59")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR03"
 			(at 48.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9559,7 +9559,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR019")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9577,7 +9577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a72b7c81-87c4-49ba-80a1-134c8be02015")
-		(property "Reference" "R5"
+		(property "Reference" "R3"
 			(at 96.52 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9652,7 +9652,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "R5")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9670,7 +9670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a88a4e85-a9f9-469d-b53b-03cb34d8aa7e")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR029"
 			(at 232.41 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9731,7 +9731,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR015")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9749,7 +9749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aafc12fd-6af4-4c9c-8755-c52fbe104441")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR022"
 			(at 207.01 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9810,7 +9810,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR08")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -9828,7 +9828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2370050-e56e-4d19-8d2d-b5422e604c2b")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG03"
 			(at 98.8926 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +9888,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#FLG01")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -10288,7 +10288,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4256e2d-e62d-4ac9-86bf-0b8d025a762b")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 54.61 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10348,7 +10348,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -10366,7 +10366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d793f48a-263e-40ec-9e49-1d19b706aea9")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR016"
 			(at 105.41 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -10426,7 +10426,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR023")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10537,7 +10537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da27cbb9-d8ca-4ab9-b90d-a8f464412577")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR08"
 			(at 67.31 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -10597,7 +10597,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR018")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -10615,7 +10615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da42e997-4eec-4c10-910b-4641cc3de751")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09"
 			(at 68.58 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10675,7 +10675,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR06")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -10693,7 +10693,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc4eb7e7-453d-4be6-b859-72f8f09afc52")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR011"
 			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10753,7 +10753,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR07")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10771,7 +10771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd175049-b882-470d-bc71-b2f923c8c3c4")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR031"
 			(at 260.35 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -10831,7 +10831,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR016")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -10849,7 +10849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de939e2a-9568-4866-b3f6-6826cfd21be6")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR021"
 			(at 151.13 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10910,7 +10910,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR039")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10928,7 +10928,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df0490c8-d362-47b7-8c3b-0a0452bbd1a3")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR018"
 			(at 114.3 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10988,7 +10988,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR043")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -11097,7 +11097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0450d7f-59a4-48ea-8667-907adaafee7a")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR04"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -11157,7 +11157,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR02")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -11175,7 +11175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f47c11bc-030f-4198-b782-b995866b3b42")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR025"
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11236,7 +11236,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR011")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -11273,7 +11273,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11284,7 +11284,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZX79_SER.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nz9f2v4s-d.pdf"
 			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11306,7 +11306,7 @@
 				)
 			)
 		)
-		(property "MPN" "BZX79-C10,113"
+		(property "MPN" " SZNZ9F10VST5G"
 			(at 72.39 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11344,7 +11344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa0d663d-8f6a-4b37-9782-7748596fff0b")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR027"
 			(at 232.41 127 0)
 			(hide yes)
 			(show_name no)
@@ -11405,7 +11405,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR013")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
