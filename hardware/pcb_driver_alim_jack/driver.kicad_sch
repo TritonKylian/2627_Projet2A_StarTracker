@@ -2467,6 +2467,10 @@
 		(at 100.33 163.83)
 		(uuid "d57f39dc-ceb4-427a-9abf-19bdd0a43ed0")
 	)
+	(no_connect
+		(at 68.58 142.24)
+		(uuid "e9d5ef7c-d1ee-493a-a2d7-bd1b6b667340")
+	)
 	(wire
 		(pts
 			(xy 107.95 167.64) (xy 107.95 168.91)
