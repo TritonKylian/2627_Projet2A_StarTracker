@@ -2435,6 +2435,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Via ils sont bien?\n"
+		(exclude_from_sim no)
+		(at 37.846 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4fe0ef97-aba0-45a9-9d78-9e1b8bf9eb74")
+	)
+	(text "VCC je mets quoi?\n"
+		(exclude_from_sim no)
+		(at 40.894 164.084 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a7da33c7-2642-439e-bb6f-87107b0afb96")
+	)
 	(junction
 		(at 87.63 118.11)
 		(diameter 0)
