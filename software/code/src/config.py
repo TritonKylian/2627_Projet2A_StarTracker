@@ -6,7 +6,7 @@ CONFIG = {
     
     # Configuration Moteurs (NEMA17 + TMC2209)
     "STEPS_PER_REV": 400,          # NEMA17 haute résolution (0.9° par pas entier)
-    "MICROSTEPPING": 64,           # TMC2209 (1/64 interpolé vers 1/256 via MicroPlyer jsp trop comment Microplyer fait ça)
+    "MICROSTEPPING": 32,           # TMC2209 (1/64 interpolé vers 1/256 via MicroPlyer jsp trop comment Microplyer fait ça)
     
     # Ratios de réduction mécanique (Courroies + Engrenages)
     "GEAR_RATIO_RA": 400.0 / 16.0, # Couronne 400 dents / Pignon 16 dents

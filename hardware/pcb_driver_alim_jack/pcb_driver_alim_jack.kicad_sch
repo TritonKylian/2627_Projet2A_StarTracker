@@ -2985,7 +2985,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Q_PMOS_GSD"
+		(symbol "Transistor_FET:Q_PMOS_GDS"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -3006,7 +3006,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_PMOS_GSD"
+			(property "Value" "Q_PMOS_GDS"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3039,7 +3039,7 @@
 					)
 				)
 			)
-			(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(property "Description" "P-MOSFET transistor, gate/drain/source"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3061,7 +3061,7 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GSD_0_1"
+			(symbol "Q_PMOS_GDS_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -3228,7 +3228,7 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GSD_1_1"
+			(symbol "Q_PMOS_GDS_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -3248,9 +3248,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3266,9 +3266,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "D"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4573,6 +4573,18 @@
 		(uuid "020b4691-8d92-4af8-8db4-f108de4cec74")
 	)
 	(junction
+		(at 114.3 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09f48d97-5730-4ce3-8210-555ba59e870e")
+	)
+	(junction
+		(at 54.61 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16a12fc3-5f75-443f-9cc6-1a65c10b350c")
+	)
+	(junction
 		(at 228.6 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4595,12 +4607,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42fd150c-4174-4b6f-9c4e-4de70c1ba9b4")
-	)
-	(junction
-		(at 54.61 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4317ea7e-37a9-4bd2-89e3-39e0d4f89670")
 	)
 	(junction
 		(at 20.32 172.72)
@@ -4627,7 +4633,13 @@
 		(uuid "5750344d-2dd6-40df-acf2-4b4be7f80ae3")
 	)
 	(junction
-		(at 114.3 110.49)
+		(at 134.62 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d0627f4-76de-455f-8a49-49524167b570")
+	)
+	(junction
+		(at 146.05 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d3ebe85-4642-47af-9464-d8d14e33de40")
@@ -4639,16 +4651,16 @@
 		(uuid "6eb02f93-8748-4d25-9f66-3e7b7e7a6e4e")
 	)
 	(junction
-		(at 92.71 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "734538b7-c529-40b9-8535-ab67386c97b8")
-	)
-	(junction
 		(at 77.47 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75fe2a37-68cb-437e-aae6-826617076696")
+	)
+	(junction
+		(at 124.46 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8db78ec4-d847-4872-9efd-effa9b0aca38")
 	)
 	(junction
 		(at 48.26 95.25)
@@ -4687,6 +4699,12 @@
 		(uuid "cd3a0fd2-5f13-4c90-9ae7-09bed17956dc")
 	)
 	(junction
+		(at 92.71 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df91928f-f50f-4047-a6ce-c82369b81a45")
+	)
+	(junction
 		(at 93.98 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4705,10 +4723,10 @@
 		(uuid "ed84bc21-0f90-4552-83dd-29f7b4ec6360")
 	)
 	(junction
-		(at 78.74 38.1)
+		(at 60.96 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f73d4b12-a572-4e9c-a6cb-e7aa7ad2e4e8")
+		(uuid "f1121fc9-e40f-4a14-b16e-17d2fa75e49c")
 	)
 	(no_connect
 		(at 226.06 134.62)
@@ -4788,23 +4806,13 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 95.25) (xy 142.24 95.25)
+			(xy 137.16 95.25) (xy 148.59 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "026972c2-5454-44fb-a7ad-a8efb37d1f72")
-	)
-	(wire
-		(pts
-			(xy 104.14 110.49) (xy 114.3 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04800f57-8ccd-46ac-81be-d634df9eff8b")
 	)
 	(wire
 		(pts
@@ -4825,16 +4833,6 @@
 			(type default)
 		)
 		(uuid "16713f42-b999-4a60-ba3a-afcd3bf4dd84")
-	)
-	(wire
-		(pts
-			(xy 54.61 38.1) (xy 63.5 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "168dab72-80be-497c-bf22-d1de9b8ec16a")
 	)
 	(wire
 		(pts
@@ -4878,6 +4876,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 110.49) (xy 124.46 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a814f7c-87b9-40a1-8ed0-8c4d62847172")
+	)
+	(wire
+		(pts
 			(xy 20.32 166.37) (xy 22.86 166.37)
 		)
 		(stroke
@@ -4885,6 +4893,16 @@
 			(type default)
 		)
 		(uuid "30b4719a-08b4-424e-9459-4a8e23ae4f96")
+	)
+	(wire
+		(pts
+			(xy 104.14 110.49) (xy 114.3 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ab518d-e19d-414e-b2bc-0939357e979e")
 	)
 	(wire
 		(pts
@@ -4988,7 +5006,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 48.26) (xy 78.74 48.26)
+			(xy 60.96 48.26) (xy 68.58 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5038,7 +5056,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 134.62) (xy 73.66 134.62)
+			(xy 148.59 134.62) (xy 73.66 134.62)
 		)
 		(stroke
 			(width 0)
@@ -5118,16 +5136,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 110.49) (xy 124.46 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94d44e98-d935-44ab-a19c-ca2262590151")
-	)
-	(wire
-		(pts
 			(xy 88.9 85.09) (xy 151.13 85.09)
 		)
 		(stroke
@@ -5178,16 +5186,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 38.1) (xy 92.71 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e6f107e-d3f2-42a3-ae29-a91983d7d2a2")
-	)
-	(wire
-		(pts
 			(xy 68.58 45.72) (xy 68.58 48.26)
 		)
 		(stroke
@@ -5205,6 +5203,16 @@
 			(type default)
 		)
 		(uuid "a7cdce55-2bc8-42c8-aac5-440377e72cf0")
+	)
+	(wire
+		(pts
+			(xy 54.61 38.1) (xy 60.96 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac288daa-da14-4e45-920b-12f3ae61f6f4")
 	)
 	(wire
 		(pts
@@ -5238,6 +5246,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 110.49) (xy 134.62 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b962a5af-217e-4d9d-82f4-1ac6b9636c83")
+	)
+	(wire
+		(pts
 			(xy 254 148.59) (xy 275.59 148.59)
 		)
 		(stroke
@@ -5255,6 +5273,16 @@
 			(type default)
 		)
 		(uuid "c32b240d-99e1-478a-8f5b-4473736d0637")
+	)
+	(wire
+		(pts
+			(xy 60.96 38.1) (xy 63.5 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c76b946e-36a0-43ad-9e7d-4e85c1868e75")
 	)
 	(wire
 		(pts
@@ -5285,6 +5313,16 @@
 			(type default)
 		)
 		(uuid "cf5da7d2-883f-4f36-ad86-9e6162e36845")
+	)
+	(wire
+		(pts
+			(xy 73.66 38.1) (xy 92.71 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfbd2fd3-3117-4dfb-b285-48b5b1a0c305")
 	)
 	(wire
 		(pts
@@ -5338,13 +5376,23 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 95.25) (xy 142.24 134.62)
+			(xy 148.59 95.25) (xy 148.59 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e7362e0d-5ab0-4071-84bd-9caa3b393353")
+	)
+	(wire
+		(pts
+			(xy 134.62 110.49) (xy 146.05 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e77a4767-0ba8-4c08-b8a9-c5c49207bd39")
 	)
 	(wire
 		(pts
@@ -5368,7 +5416,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 45.72) (xy 78.74 48.26)
+			(xy 60.96 45.72) (xy 60.96 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6228,7 +6276,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02e29926-0b0e-46c7-af5b-e0b4da152e90")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR029"
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6289,7 +6337,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR026")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -7242,7 +7290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3292f76a-cbac-471b-8719-94d160de8e94")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR033"
 			(at 234.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7302,7 +7350,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR030")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -7310,7 +7358,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 124.46 110.49 0)
+		(at 146.05 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7318,10 +7366,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3a427f93-ea50-4215-bcd5-e18f63889922")
-		(property "Reference" "#PWR019"
-			(at 124.46 114.3 0)
+		(property "Reference" "#PWR022"
+			(at 146.05 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7332,7 +7379,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 124.46 105.41 0)
+			(at 145.542 106.172 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7342,7 +7389,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 110.49 0)
+			(at 146.05 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7353,7 +7400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 110.49 0)
+			(at 146.05 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7364,7 +7411,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 124.46 110.49 0)
+			(at 146.05 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7380,7 +7427,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR019")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7659,7 +7706,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40594eab-de67-476c-ad31-027da7c4c695")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR031"
 			(at 232.41 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7720,7 +7767,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR028")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7910,6 +7957,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 114.3 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4397b5b9-e8d3-4c26-8dca-274eba1f66e7")
+		(property "Reference" "#PWR018"
+			(at 114.3 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cd766f9-1551-4d0d-9eaa-82c9dffeb4c4")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 66.04 99.06 0)
 		(unit 1)
@@ -8003,6 +8128,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
+		(at 68.58 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4ae0e2ff-93c6-4d65-b4ea-0afc990d33c4")
+		(property "Reference" "Q2"
+			(at 68.58 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Q_PMOS_GDS"
+			(at 68.58 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
+			(at 66.04 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/irf4905spbf.pdf"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-MOSFET transistor, gate/drain/source"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a62cb8a0-9c87-45a6-bc59-bb73e244a6cd")
+		)
+		(pin "1"
+			(uuid "ecb65994-4f08-497b-a6f8-001fc6a76ce2")
+		)
+		(pin "2"
+			(uuid "0cac00e6-099d-4246-b707-79014d7aa41c")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 104.14 114.3 0)
 		(unit 1)
@@ -8012,7 +8220,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4d1ce8fd-a768-4a72-9647-3d892c8bb2af")
 		(property "Reference" "C6"
 			(at 107.95 113.0299 0)
@@ -8345,6 +8552,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 134.62 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64afeb6f-801f-4c5b-85f9-72396ee9062b")
+		(property "Reference" "C10"
+			(at 138.43 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 138.43 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 135.5852 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61A226ME51%23"
+			(at 134.62 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 134.62 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A226ME51L"
+			(at 138.43 113.0299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "226f4e6c-2640-4d37-84a0-cf180718b5b4")
+		)
+		(pin "2"
+			(uuid "73c5439b-2fc4-4fb0-843e-5f74398ae62c")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 137.16 104.14 0)
 		(unit 1)
@@ -8354,9 +8653,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6c7dc46d-e6bd-4d36-8362-455a496bd3d3")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR021"
 			(at 137.16 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -8368,7 +8666,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 109.22 0)
+			(at 136.652 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8416,7 +8714,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR020")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -8513,99 +8811,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_PMOS_GSD")
-		(at 68.58 40.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7a8abdab-826f-4cc6-beb2-7cedc049a47b")
-		(property "Reference" "Q1"
-			(at 68.58 31.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Q_PMOS_GSD"
-			(at 68.58 34.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
-			(at 66.04 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/irf4905spbf.pdf"
-			(at 68.58 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "P-MOSFET transistor, gate/source/drain"
-			(at 68.58 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "IRF4905STRLPBF"
-			(at 68.58 31.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "a1d59f93-ea8e-437f-b637-22fd658a434c")
-		)
-		(pin "1"
-			(uuid "d7c2eb87-e2a6-427e-af60-066861044dc8")
-		)
-		(pin "2"
-			(uuid "5204a208-dbef-4169-8f24-18258b4174cb")
-		)
-		(instances
-			(project "pcb_driver_alim_jack"
-				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 20.32 182.88 0)
 		(unit 1)
@@ -8685,7 +8890,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 114.3 0)
+		(at 146.05 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8695,8 +8900,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c7a171c-0908-4644-8bee-b4e1aafa05fa")
-		(property "Reference" "C8"
-			(at 118.11 113.0299 0)
+		(property "Reference" "C11"
+			(at 149.86 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8707,7 +8912,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 118.11 115.5699 0)
+			(at 149.86 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8718,7 +8923,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 115.2652 118.11 0)
+			(at 147.0152 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8729,7 +8934,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM188R71H104KA93%23"
-			(at 114.3 114.3 0)
+			(at 146.05 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8740,7 +8945,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 114.3 114.3 0)
+			(at 146.05 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8751,7 +8956,7 @@
 			)
 		)
 		(property "MPN" "GRM188R71H104KA93D"
-			(at 118.11 113.0299 0)
+			(at 149.86 113.0299 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8770,7 +8975,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "C8")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -8993,7 +9198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92527e04-2958-4880-b456-d536d3bbdd35")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR035"
 			(at 261.62 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9053,7 +9258,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR032")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -9161,6 +9366,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 134.62 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b763836-d9e9-468a-a5e9-9b33b4634c09")
+		(property "Reference" "#PWR020"
+			(at 134.62 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 134.62 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc6482e4-1884-4e85-a663-773b97ddae23")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 213.36 134.62 270)
 		(unit 1)
 		(body_style 1)
@@ -9171,7 +9454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c1b5165-be93-4cdf-a15e-85cf2460395e")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR026"
 			(at 207.01 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9232,7 +9515,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR023")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9328,7 +9611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a227bbf5-c4ed-4b73-9fab-96ca5cec2d08")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR027"
 			(at 207.01 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9389,7 +9672,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR024")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9670,7 +9953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a88a4e85-a9f9-469d-b53b-03cb34d8aa7e")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR032"
 			(at 232.41 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9731,7 +10014,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR029")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -9749,7 +10032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aafc12fd-6af4-4c9c-8755-c52fbe104441")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR025"
 			(at 207.01 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9810,7 +10093,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR022")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -10085,6 +10368,84 @@
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 124.46 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba2b9bf9-b8c5-4bec-a310-2be1c22bc3b1")
+		(property "Reference" "#PWR019"
+			(at 124.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f91cf76-20ea-4065-9901-9358086f579e")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -10771,7 +11132,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd175049-b882-470d-bc71-b2f923c8c3c4")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR034"
 			(at 260.35 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -10831,7 +11192,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR031")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -10849,7 +11210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de939e2a-9568-4866-b3f6-6826cfd21be6")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR024"
 			(at 151.13 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10910,7 +11271,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR021")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -10918,7 +11279,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 118.11 0)
+		(at 146.05 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10928,8 +11289,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df0490c8-d362-47b7-8c3b-0a0452bbd1a3")
-		(property "Reference" "#PWR018"
-			(at 114.3 124.46 0)
+		(property "Reference" "#PWR023"
+			(at 146.05 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10940,7 +11301,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 123.19 0)
+			(at 146.05 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10950,7 +11311,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 118.11 0)
+			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10961,7 +11322,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 118.11 0)
+			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10972,7 +11333,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 118.11 0)
+			(at 146.05 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10988,7 +11349,191 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR018")
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 114.3 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ea87b9a1-0ef3-4992-a507-fe4dd392841d")
+		(property "Reference" "C8"
+			(at 118.11 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 118.11 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 115.2652 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61A226ME51%23"
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A226ME51L"
+			(at 118.11 113.0299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ef409a2-c147-4ac0-b029-a9b335555148")
+		)
+		(pin "2"
+			(uuid "b61b4e37-aff4-4a49-a81a-8a8e5f6a9410")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 124.46 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec439d55-3f53-4856-8723-095bd2035696")
+		(property "Reference" "C9"
+			(at 128.27 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 128.27 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 125.4252 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61A226ME51%23"
+			(at 124.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 124.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR61A226ME51L"
+			(at 128.27 113.0299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35bc4aa4-c084-4563-a807-f4969c01b04b")
+		)
+		(pin "2"
+			(uuid "474d41b5-9738-4753-8327-f66b9d9fc624")
+		)
+		(instances
+			(project "pcb_driver_alim_jack"
+				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11175,7 +11720,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f47c11bc-030f-4198-b782-b995866b3b42")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR028"
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11236,7 +11781,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR025")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -11244,7 +11789,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 78.74 41.91 270)
+		(at 60.96 41.91 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11254,7 +11799,7 @@
 		(dnp no)
 		(uuid "f8a10144-ff9c-437c-ad7b-69bdde34ed41")
 		(property "Reference" "D2"
-			(at 72.39 41.91 0)
+			(at 55.626 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11264,7 +11809,7 @@
 			)
 		)
 		(property "Value" "D_Zener"
-			(at 74.93 41.91 0)
+			(at 57.912 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11274,7 +11819,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-923"
-			(at 78.74 41.91 0)
+			(at 60.96 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +11830,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nz9f2v4s-d.pdf"
-			(at 78.74 41.91 0)
+			(at 60.96 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11296,7 +11841,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 78.74 41.91 0)
+			(at 60.96 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +11852,7 @@
 			)
 		)
 		(property "MPN" " SZNZ9F10VST5G"
-			(at 72.39 41.91 0)
+			(at 54.61 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11344,7 +11889,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa0d663d-8f6a-4b37-9782-7748596fff0b")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR030"
 			(at 232.41 127 0)
 			(hide yes)
 			(show_name no)
@@ -11405,7 +11950,7 @@
 		(instances
 			(project "pcb_driver_alim_jack"
 				(path "/ecde9d1e-d508-4429-baa2-a1799e5f232d"
-					(reference "#PWR027")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
