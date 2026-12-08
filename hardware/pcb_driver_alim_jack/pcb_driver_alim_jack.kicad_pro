@@ -78,15 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|90412500|46537500|d2744b1c-c724-425d-acde-7d7b3c33c366|5a9964bc-e904-414c-8f67-c807c044daee",
-          "Can't do it with this component"
-        ],
-        [
           "clearance|90412500|47962500|b08908d2-c444-492d-9d9c-6c7034223bd4|44e9781f-1c91-43c1-a7b9-af764cbb72d2",
-          "Can't do it with this component"
-        ],
-        [
-          "clearance|90587500|46537500|d2744b1c-c724-425d-acde-7d7b3c33c366|08e834b3-1e32-4158-8c4d-01b7d9edcc57",
           "Can't do it with this component"
         ],
         [
@@ -703,7 +695,7 @@
         "uuid": "ecde9d1e-d508-4429-baa2-a1799e5f232d"
       }
     ],
-    "used_designators": "R1-29,#FLG1-9,J1-12,#PWR1-50,#PWR101-136,D1-8,A1-3,C1-20,F1,H1-4,JPCB1,L1,LN1,Q1,U1-5",
+    "used_designators": "J1-12,R1-29,#FLG1-9,D1-8,#PWR1-50,#PWR101-136,A1-3,C1-20,F1,H1-4,JPCB1,L1,LN1,Q1,U1-5",
     "variants": []
   },
   "sheets": [

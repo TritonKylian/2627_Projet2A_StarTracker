@@ -12442,7 +12442,7 @@
 		(descr "Through hole straight socket strip, 2x20, 2.54mm pitch, double rows (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 2x20 2.54mm double row")
 		(property "Reference" "J2"
-			(at -1.27 2.77 90)
+			(at 1.93 2.57 90)
 			(layer "B.SilkS")
 			(uuid "13d7c208-2864-4d5a-832d-2dc7d7466cd7")
 			(effects
@@ -13270,8 +13270,9 @@
 		(uuid "a37c0531-9023-4590-bce6-f4d49f8fc977")
 	)
 	(image
-		(at 84.642045 -74.866617)
+		(at 230.783848 7.1)
 		(layer "F.Cu")
+		(scale 0.838573)
 		(data "iVBORw0KGgoAAAANSUhEUgAACAYAAAYwCAIAAABknkjQAAAAA3NCSVQICAjb4U/gAAAgAElEQVR4"
 			"nOzdybMs133g99/vZN3hjQAeBgIgBmIQSZGiOKo1WN2yLdrdsqxNRy9ajrDbq147vLK9sB3h/8Eb"
 			"r7zohWyH7GiHQtpI0bKtoNRqihoJcQRAEiCmB7wB9717b1WenxcnM+vkWJlVWXWrbn0/IYH31c06"
