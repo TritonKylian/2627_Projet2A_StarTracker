@@ -4603,6 +4603,12 @@
 		(uuid "2457a15d-2b19-4ea8-a074-8900a3239155")
 	)
 	(junction
+		(at 78.74 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32d23f32-fcf2-4d10-80d7-ccf4b6a8838b")
+	)
+	(junction
 		(at 20.32 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4721,12 +4727,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed84bc21-0f90-4552-83dd-29f7b4ec6360")
-	)
-	(junction
-		(at 60.96 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1121fc9-e40f-4a14-b16e-17d2fa75e49c")
 	)
 	(no_connect
 		(at 226.06 134.62)
@@ -4863,6 +4863,16 @@
 			(type default)
 		)
 		(uuid "20486acb-e640-4390-96e0-8536b163f231")
+	)
+	(wire
+		(pts
+			(xy 78.74 48.26) (xy 68.58 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22e35cb6-2f61-4961-a92b-c29898d848ec")
 	)
 	(wire
 		(pts
@@ -5006,16 +5016,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 48.26) (xy 68.58 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62f7ec99-b645-4cf2-b134-dc1e3e8687b0")
-	)
-	(wire
-		(pts
 			(xy 20.32 172.72) (xy 22.86 172.72)
 		)
 		(stroke
@@ -5023,6 +5023,16 @@
 			(type default)
 		)
 		(uuid "64405831-d3f7-447c-b45a-099166812243")
+	)
+	(wire
+		(pts
+			(xy 78.74 45.72) (xy 78.74 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "656b5839-3de0-4ab7-bb31-f5e241c33683")
 	)
 	(wire
 		(pts
@@ -5206,7 +5216,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 38.1) (xy 60.96 38.1)
+			(xy 54.61 38.1) (xy 63.5 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5276,16 +5286,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 38.1) (xy 63.5 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c76b946e-36a0-43ad-9e7d-4e85c1868e75")
-	)
-	(wire
-		(pts
 			(xy 82.55 110.49) (xy 93.98 110.49)
 		)
 		(stroke
@@ -5316,7 +5316,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 38.1) (xy 92.71 38.1)
+			(xy 73.66 38.1) (xy 78.74 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5416,16 +5416,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 45.72) (xy 60.96 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed3f64f9-851b-4ef8-8714-41a4fe16b7f6")
-	)
-	(wire
-		(pts
 			(xy 50.8 38.1) (xy 54.61 38.1)
 		)
 		(stroke
@@ -5453,6 +5443,16 @@
 			(type default)
 		)
 		(uuid "f37a6a91-7f27-45d0-8e5b-992c16b99d9e")
+	)
+	(wire
+		(pts
+			(xy 78.74 38.1) (xy 92.71 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f519ed55-bcca-42f7-ac54-1ecaacec4040")
 	)
 	(wire
 		(pts
@@ -7635,7 +7635,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 105.41 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -10578,7 +10578,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 66.802 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -10827,7 +10827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 67.31 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11789,7 +11789,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 60.96 41.91 270)
+		(at 78.74 41.91 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11799,7 +11799,7 @@
 		(dnp no)
 		(uuid "f8a10144-ff9c-437c-ad7b-69bdde34ed41")
 		(property "Reference" "D2"
-			(at 55.626 42.672 0)
+			(at 73.406 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11809,7 +11809,7 @@
 			)
 		)
 		(property "Value" "D_Zener"
-			(at 57.912 42.926 0)
+			(at 75.692 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11819,7 +11819,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-923"
-			(at 60.96 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11830,7 +11830,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nz9f2v4s-d.pdf"
-			(at 60.96 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11841,7 +11841,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 60.96 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11852,7 +11852,7 @@
 			)
 		)
 		(property "MPN" " SZNZ9F10VST5G"
-			(at 54.61 41.91 0)
+			(at 72.39 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
